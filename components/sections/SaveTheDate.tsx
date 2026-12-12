@@ -1,0 +1,3 @@
+import { Reveal } from '../ui/Reveal';
+import { Countdown } from './Countdown';
+export function SaveTheDate({date,iso,image}:{date:string;iso:string;image:string}) { return <section className="save-date" style={{backgroundImage:`linear-gradient(90deg,rgba(15,22,16,.88),rgba(15,22,16,.45)),url('${image}')`}}><Reveal><div className="save-copy"><span className="eyebrow">SAVE THE DATE</span><p className="script">and so, the adventure begins</p><h2>{date}</h2><p className="save-sub">We would be honoured to have you with us.</p><Countdown date={iso}/><a className="text-link" href="#events">THE CELEBRATION DETAILS ↗</a></div></Reveal></section>; }

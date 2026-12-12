@@ -1,0 +1,1 @@
+Add your licensed / royalty-free wedding music MP3 here and name it wedding-music.mp3. Playback begins when the guest clicks OPEN INVITATION. The floating control lets guests pause or resume the track. Keep the file reasonably compressed (ideally under 5 MB).
