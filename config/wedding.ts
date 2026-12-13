@@ -77,7 +77,7 @@ events: [
   ],
   images: {
     cover:
-      "images/save-the-date.png",
+      "/images/save-the-date.jpeg",
     hero: "images/hero.jpeg",
     story:
       "images/story.jpeg",

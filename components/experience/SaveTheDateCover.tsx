@@ -44,9 +44,7 @@ export function SaveTheDateCover({
       {/* Background photograph */}
       <div
         className="cover-background"
-        style={{
-          backgroundImage: `url("${image}")`,
-        }}
+        style={{ backgroundImage: `url(${JSON.stringify(image)})` }}
         aria-hidden="true"
       />
 

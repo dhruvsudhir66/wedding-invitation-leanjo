@@ -8105,3 +8105,7 @@ body { background: var(--ea-paper); color: var(--ea-ink); font-family: var(--fon
     font-size: 13px;
   }
 }
+
+.cover-centerpiece {
+  margin-bottom: 30px;
+}
