@@ -8109,3 +8109,56 @@ body { background: var(--ea-paper); color: var(--ea-ink); font-family: var(--fon
 .cover-centerpiece {
   margin-bottom: 30px;
 }
+
+/* Save the Date: fixed viewport, no scrolling */
+.cover-screen {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.cover-background,
+.cover-overlay,
+.cover-grain {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.cover-frame {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Prevent default page scrolling while the cover is visible */
+html:has(.cover-screen),
+body:has(.cover-screen) {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Keep the shared wedding photograph completely static */
+.main-invitation .parallax-backdrop-image {
+  inset: 0 !important;
+  transform: none !important;
+  will-change: auto !important;
+}
+
+.main-invitation .parallax-backdrop-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}

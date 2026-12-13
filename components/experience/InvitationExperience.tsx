@@ -114,7 +114,7 @@ export function InvitationExperience() {
           >
             <ParallaxBackdrop image={w.images.hero} />
             <div className="invitation-content">
-            <Navigation monogram={w.couple.monogram} />
+            {/* <Navigation monogram={w.couple.monogram} /> */}
 
             <Hero
               name={`${w.couple.partnerOne} · ${w.couple.partnerTwo}`}
@@ -145,7 +145,7 @@ export function InvitationExperience() {
                 "/images/couple-1.jpeg",
                 "/images/couple-2.jpeg",
                 "/images/couple-3.jpeg",
-                "/images/couple-4.jpeg",
+                "/images/hero.jpeg",
                 "/images/couple-5.jpeg",
               ]}
             />
